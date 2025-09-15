@@ -31,6 +31,7 @@ class TestExpensesValidation(unittest.TestCase):
                     f"Amount '{amount}' should be invalid but was accepted"
                 )
     
+    #should be forgiving with some simple user input mistakes that don't affect validity 
     def test_forgiving_amounts(self):
         valid_amounts = ["8.5","10."]
         for amount in valid_amounts:
